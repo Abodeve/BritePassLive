@@ -1,0 +1,19 @@
+{
+  "countries": [
+    { "code": "US", "name": "United States" },
+    { "code": "GB", "name": "United Kingdom" },
+    { "code": "CA", "name": "Canada" },
+    { "code": "AU", "name": "Australia" },
+    { "code": "IE", "name": "Ireland" },
+    { "code": "DE", "name": "Germany" },
+    { "code": "FR", "name": "France" },
+    { "code": "IN", "name": "India" },
+    { "code": "JP", "name": "Japan" },
+    { "code": "BR", "name": "Brazil" },
+    { "code": "ES", "name": "Spain" },
+    { "code": "IT", "name": "Italy" },
+    { "code": "NL", "name": "Netherlands" },
+    { "code": "SE", "name": "Sweden" },
+    { "code": "SG", "name": "Singapore" }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "bolt-expo-nativewind",
+    "slug": "bolt-expo-nativewind",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "britepass",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.britepass.app",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.britepass.app",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "https",
+              "host": "britepass.me",
+              "pathPrefix": "/"
+            },
+            {
+              "scheme": "britepass"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to let you set a profile picture."
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "https:lzdxiifubonizjhtpesq.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx6ZHhpaWZ1Ym9uaXpqaHRwZXNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDU5NzkwNTQsImV4cCI6MjA2MTU1NTA1NH0.tlM9TZDy0Sqt5C_c_B8zoJIelJ1XmdZN04MlvcjD1lQ"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

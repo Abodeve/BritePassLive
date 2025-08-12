@@ -1,0 +1,13 @@
+{
+  "types": [
+    { "label": "Certificate", "value": "certificate" },
+    { "label": "Diploma", "value": "diploma" },
+    { "label": "Associate Degree", "value": "associate_degree" },
+    { "label": "Bachelor's Degree", "value": "bachelors_degree" },
+    { "label": "Graduate Certificate", "value": "graduate_certificate" },
+    { "label": "Postgraduate Diploma", "value": "postgraduate_diploma" },
+    { "label": "Master's Degree", "value": "masters_degree" },
+    { "label": "Doctoral Degree", "value": "doctorate_degree" },
+    { "label": "Other", "value": "other" }
+  ]
+}
